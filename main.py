@@ -6,10 +6,22 @@ def kurang(a, b):
     return a - b
 
 
+def kali(a, b):
+    return a * b
+
+
+def bagi(a, b):
+    if b == 0:
+        return "Error: tidak bisa dibagi nol"
+    return a / b
+
+
 def tampilkan_menu():
     print("\n=== KALKULATOR ===")
     print("1. Tambah")
     print("2. Kurang")
+    print("3. Kali")
+    print("4. Bagi")
     print("0. Keluar")
 
 
@@ -22,7 +34,7 @@ def main():
             print("Terima kasih!")
             break
 
-        if pilihan not in ["1", "2"]:
+        if pilihan not in ["1", "2", "3", "4"]:
             print("Menu tidak valid.")
             continue
 
@@ -37,6 +49,10 @@ def main():
             print("Hasil:", tambah(a, b))
         elif pilihan == "2":
             print("Hasil:", kurang(a, b))
+        elif pilihan == "3":
+            print("Hasil:", kali(a, b))
+        elif pilihan == "4":
+            print("Hasil:", bagi(a, b))
 
 
 if __name__ == "__main__":
