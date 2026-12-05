@@ -65,11 +65,84 @@ Program tidak memerlukan library tambahan.
 
 ## Panduan Menjalankan
 
-(isi nanti)
+Jalankan perintah ini di terminal:
+ 
+```bash
+python main.py
+```
+ 
+Cara memakai:
+ 
+1. Ketik nomor menu, lalu tekan Enter.
+2. Ketik angka pertama, lalu tekan Enter.
+3. Ketik angka kedua, lalu tekan Enter.
+4. Hasil tampil, lalu menu muncul lagi.
+5. Ketik `0` untuk keluar.
+ 
+Contoh tampilan:
+ 
+```
+Pilih menu: 1
+Angka pertama: 5
+Angka kedua: 3
+Hasil: 8.0
+```
+ 
+Jika muncul pesan `python is not recognized`, tutup terminal lalu buka lagi.
+Jika masih muncul, pasang ulang Python dan pastikan **Add Python to PATH** dicentang.
 
 ## Dokumentasi Teknis
 
-(isi nanti)
+
+### Flowchart
+ 
+```mermaid
+flowchart TD
+    A([Mulai]) --> B[Tampilkan menu]
+    B --> C[/Input nomor menu/]
+    C --> D{Menu = 0?}
+    D -->|Ya| Z([Selesai])
+    D -->|Tidak| E{Menu valid 1-6?}
+    E -->|Tidak| X1[Tampilkan pesan menu tidak valid]
+    E -->|Ya| F[/Input angka pertama dan kedua/]
+    F --> G{Input angka valid?}
+    G -->|Tidak| X2[Tampilkan pesan input bukan angka]
+    G -->|Ya| H{Menu apa?}
+    H -->|1| P1[a + b]
+    H -->|2| P2[a - b]
+    H -->|3| P3[a * b]
+    H -->|5| P5[a ** b]
+    H -->|4 atau 6| I{b = 0?}
+    I -->|Ya| X3[Tampilkan Error: tidak bisa dibagi nol]
+    I -->|Tidak| P4[a / b atau a % b]
+    P1 --> R[/Tampilkan hasil/]
+    P2 --> R
+    P3 --> R
+    P5 --> R
+    P4 --> R
+    R --> B
+    X1 --> B
+    X2 --> B
+    X3 --> B
+```
+ 
+### Penjelasan Alur
+ 
+1. Program menampilkan menu dan meminta nomor menu.
+2. Jika menu `0`, program selesai.
+3. Jika menu tidak valid, program menampilkan pesan lalu kembali ke menu.
+4. Program meminta dua angka. Jika bukan angka, program menampilkan pesan lalu kembali ke menu.
+5. Program menghitung sesuai menu yang dipilih.
+6. Untuk pembagian dan sisa bagi, program cek dulu apakah angka kedua 0. Jika ya, muncul pesan error.
+7. Hasil ditampilkan, lalu menu muncul lagi.
+ 
+### Pembagian Kontribusi
+ 
+| Anggota | Branch | Kontribusi |
+|---------|--------|------------|
+| Leointin Sevanya Kewas | `fitur-dasar` | Membuat repositori, kerangka program, menu, serta fitur penjumlahan dan pengurangan |
+| Marcello Darryl Rompis | `fitur-kali-bagi` | Mengerjakan fitur perkalian dan pembagian |
+| Missael Eyzzer Marlon Majumba | `fitur-pangkat-sisa` | Mengerjakan fitur perpangkatan dan sisa bagi |
 
 ## Daftar Kontributor
 
