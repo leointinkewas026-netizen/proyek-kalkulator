@@ -17,11 +17,51 @@ Mata kuliah: Pengenalan Pemrograman, Universitas Sam Ratulangi.
 
 ## Fitur Utama
 
-(isi nanti)
+
+| Menu | Fungsi | Contoh Masukan | Hasil |
+|------|--------|----------------|-------|
+| 1 | Penjumlahan | 5 dan 3 | 8.0 |
+| 2 | Pengurangan | 5 dan 3 | 2.0 |
+| 3 | Perkalian | 4 dan 5 | 20.0 |
+| 4 | Pembagian | 10 dan 4 | 2.5 |
+| 5 | Perpangkatan | 2 dan 3 | 8.0 |
+| 6 | Sisa bagi | 10 dan 3 | 1.0 |
+| 0 | Keluar | - | - |
+ 
+Pembagian dan sisa bagi dengan angka kedua 0 menampilkan pesan `Error: tidak bisa dibagi nol.`
 
 ## Panduan Instalasi
 
-(isi nanti)
+**Persiapan (cukup satu kali)**
+ 
+1. Pasang Python dari [python.org/downloads](https://www.python.org/downloads/).
+   Saat instalasi, centang **Add Python to PATH**. Cek dengan:
+ 
+   ```bash
+   python --version
+   ```
+ 
+2. Pasang Git dari [git-scm.com/downloads](https://git-scm.com/downloads). Cek dengan:
+ 
+   ```bash
+   git --version
+   ```
+ 
+**Mengunduh program**
+ 
+3. Buka terminal, lalu salin repositori:
+ 
+   ```bash
+   git clone https://github.com/leointinkewas026-netizen/proyek-kalkulator.git
+   ```
+ 
+4. Masuk ke folder program:
+ 
+   ```bash
+   cd proyek-kalkulator
+   ```
+ 
+Program tidak memerlukan library tambahan.
 
 ## Panduan Menjalankan
 
