@@ -13,7 +13,7 @@ Program juga memeriksa kesalahan, yaitu:
 
 Program dibuat oleh tiga anggota memakai Git dan GitHub.
 Kami memakai fitur branch dan pull request.
-Mata kuliah: Pengenalan Pemrograman, Universitas Sam Ratulangi.
+Mata kuliah: Pengenalan Pemrograman, Universitas Sam Ratulangi. Dosen: Rendy Syahputra, S.Kom., M.Kom.
 
 ## Fitur Utama
 
